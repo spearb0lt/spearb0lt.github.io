@@ -1,14 +1,14 @@
 cv:
   name: Shubhro Dev
-  label: AI/ML Researcher
+  label: Machine Learning Engineer
   email: shubhro2004@gmail.com
   phone: +91 8272979689
   location: Kolkata, West Bengal, India
   image: ""
   summary: >
-    AI/ML researcher and Computer Science undergraduate at RGIPT working on large language models,
-    multimodal deep learning, federated learning, differential privacy and time-series analysis.
-    Currently a Technical Research Intern at Siemens.
+    Machine Learning Engineer at Bermudes Inc and a 2026 Computer Science and Engineering graduate of RGIPT.
+    Research experience in LLMs, NLP, time-series analysis, multimodal deep learning, federated learning,
+    differential privacy and CV. Previously an AI Research Intern at Siemens.
 
   social_networks:
     - network: GitHub
@@ -21,11 +21,11 @@ cv:
       - institution: 'Rajiv Gandhi Institute of Petroleum Technology (RGIPT)<br><span class="edu-note">(An Institute of National Importance along the lines of the <b>IITs</b>)</span>'
         location: "Jais,<br>Uttar Pradesh,<br>India"
         url: https://www.rgipt.ac.in/
-        area: 'Computer Science and Engineering <span class="edu-score">CPI 7.82</span>'
+        area: 'Computer Science and Engineering <span class="edu-score">CGPA 7.82</span>'
         studyType: Bachelor of Technology
         start_date: 2022
         end_date: 2026
-        score: "CPI 7.82 (up to 7th semester)"
+        score: "CGPA 7.82"
         # The "Institute of National Importance" note now sits under the institution
         # name (see .edu-note in assets/css/main.scss) instead of as a bullet below.
         # highlights:
@@ -50,8 +50,19 @@ cv:
         score: "94.60%"
 
     Experience:
+      - company: Bermudes Inc
+        position: Machine Learning Engineer
+        location: "Remote<br>Paris, France"
+        start_date: 2026-07-15
+        end_date: present # must be explicit: al_folio_cv 1.0.0's "Present" fallback never fires for a missing end_date
+        highlights:
+          - Built a French corporate knowledge graph of 1.9M nodes and 3.6M edges (8 entity types, 19 relation types) from 2.8M source records across SIRENE, BODACC, DECP, GLEIF and EU sanctions data, inside a six-layer corpus of 26.4M rows.
+          - "Built a 2-component Gaussian mixture model that scores transactions by how unlikely they are: ROC-AUC 0.956, PR-AUC 0.934, and 2.1% false positives on genuine transactions."
+          - Built a four-test statistical battery (Benford with sample-size-corrected MAD, zlib-MDL compressibility, 1-Wasserstein distance, binomial granularity), with each test switching itself off outside its validity conditions.
+          - "Developed five complementary graph detectors for mule and laundering networks: circular-flow cycles, fan-in/fan-out hubs, unlabelled community partitions, structuring/smurfing signatures, and shared-credential crews."
+
       - company: Siemens
-        position: Technical Research Intern, Global DAI R (SDE-IN Team)
+        position: AI Research Intern, Global DAI R (SDE-IN Team)
         location: "Bengaluru,<br>Karnataka,<br>India"
         start_date: 2026-01-01
         end_date: 2026-06-01

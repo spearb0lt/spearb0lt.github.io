@@ -28,7 +28,7 @@ cv_downloads:
   rows: labels # labels | notes | sizes . How each menu row reads (menu and split styles).
   captions: muted # muted | caps | boxed . How the words look (icons style only).
   short:
-    url: "https://drive.google.com/file/d/1GiQo5uSdp-kXcbHb6Fi5XJ081OUrJDEv/view?usp=sharing" # the 1-page version. e.g. /assets/pdf/..._1pg.pdf or a Drive link
+    url: "https://drive.google.com/file/d/1d2lJkabNzhdbXut2DI8LCgifXuYKwYAT/view?usp=drive_link" # the 1-page version. e.g. /assets/pdf/..._1pg.pdf or a Drive link
     label: 1 pager
     note: quick read # shown only when rows: notes
     size: "" # shown only when rows: sizes
